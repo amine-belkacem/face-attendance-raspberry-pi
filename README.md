@@ -6,7 +6,7 @@ A time clock that recognises people with a USB webcam and records their arrival 
 
 ## Project context
 
-I built this on my own during my first M2 (Embedded Electronic Systems) at USTHB, Algiers. The brief was to design an attendance system for employees on an embedded board, from choosing the hardware to a working demo. I handled the whole thing: Raspberry Pi setup, wiring, the Python application and the web interface.
+I built this on my own during my first M2 (Embedded Electronic Systems) at USTHB. The brief was to design an attendance system for employees on an embedded board, from choosing the hardware to a working demo. I handled the whole thing: Raspberry Pi setup, wiring, the Python application and the web interface.
 
 The Flask/KNN application started from a widely shared open-source tutorial ("Face Recognition Based Attendance System"). My work was to port it to the Raspberry Pi, integrate the hardware, add the handling of unknown faces and, while preparing this repository, fix the bugs listed below.
 
